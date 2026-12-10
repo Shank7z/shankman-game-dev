@@ -74,13 +74,17 @@ const projects = {
 
         content: `
             <h2>Overview</h2>
-            <p>This is a capstone project being made.</p>
+            <p>This is a capstone project being made by myself and 5 other team members.</p>
 
             <h2>Development</h2>
-            <p>This is where the development process will go.</p>
+            <p>I'm working as the lead programmer on the project, creating the backend systems controlling everything
+            from combat, to UI, to audio and art implementation. My team will be continuing the project without me after
+            I graduate, so I'm creating every system with the goal that my team will be able to continue using the SOs and
+            visual interfaces to rapidly add content to the game without having to program.</p>
 
             <h2>Takeaways</h2>
-            <p>This is where skills learned and used will go.</p>
+            <p>This has really cemented how difficult it is to build large projects as a solo programmer. I've had to create
+            so many interconnected systems that it is a job in-and-of-itself just to keep everything organized.</p>
         `
 
     },
