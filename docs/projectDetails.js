@@ -70,7 +70,7 @@ const projects = {
 
         description: "Roguelite JRPG inspired by Persona 1",
 		mediaType: "image",
-        media: "assets/images/StatInterface.png",
+        media: "assets/images/FightInterface.png",
 
         content: `
             <h2>Overview</h2>
