@@ -64,6 +64,27 @@ const projects = {
 
     },
 
+    "turn-based-combat": {
+
+        title: "Augmented Remeowlity",
+
+        description: "Roguelite JRPG inspired by Persona 1",
+		mediaType: "image",
+        media: "assets/images/StatInterface.png",
+
+        content: `
+            <h2>Overview</h2>
+            <p>This is a capstone project being made.</p>
+
+            <h2>Development</h2>
+            <p>This is where the development process will go.</p>
+
+            <h2>Takeaways</h2>
+            <p>This is where skills learned and used will go.</p>
+        `
+
+    },
+
     "portfolio-site": {
 
         title: "Portfolio Website",
