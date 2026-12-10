@@ -39,7 +39,7 @@ function setUpNavBar()
     '<div class="nav-bar">' +
 
         '<div class="nav-left">' +
-            '<a href="' + ROOT + 'index.html"><div class="' + homeClass + '"><p>Shankman Game Dev</p></div></a>' +
+            '<a href="' + ROOT + 'index.html"><div class="' + homeClass + '"><p>Zack Shankman</p></div></a>' +
         '</div>' +
 
         '<div class="nav-center">' +
