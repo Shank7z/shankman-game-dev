@@ -74,7 +74,7 @@ const projects = {
 
         content: `
             <h2>Overview</h2>
-            <p>I programmed this whole website from scratch in Dreamweaver using HTML, CSS, and JavaScript. The site is deployed through GitHub Pages.</p>
+            <p>I programmed this whole website from scratch in Visual Studio Code using HTML, CSS, and JavaScript. The site is deployed through GitHub Pages.</p>
 
             <h2>Takeaways</h2>
             <p>
