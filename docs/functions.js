@@ -5,6 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
 	setUpFooter();
 	updateProjectDates();
 	sortProjects("newest")
+    
 });
 
 // Sets up the nav bar with its hrefs and innerHTML
