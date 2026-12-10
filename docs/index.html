@@ -3,23 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" href="style.css">
-    <title>Shankman Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Shankman Game Dev</title>
 </head>
-	
-	
+
 <body>
-	<div id="navbar"></div>
+    <div id="navbar"></div>
 
     <div class="content">
-		<div align="center"><h1> HOME PAGE UNDER CONSTRUCTION</h1></div>
-	</div>
-	
-	
-    <div class="footer" id="footer">
-		<p> this is the footer</p>
-	</div>
 
-	<script src="functions.js"></script>
+        <!-- Introduction -->
+        <section class="home-hero">
+			<h1>Zack Shankman</h1>
+            <h2>Game Developer | Unity Programmer</h2>
+
+            <p>
+                Experienced programmer specializing in using Unity C# to
+				build interconnected systems and the tools needed for designers
+				to make the best game possible.
+            </p>
+
+            <a href="projects.html" class="home-button">
+                View My Projects
+            </a>
+        </section>
+
+
+        <!-- Featured Projects -->
+        <main class="featured-section">
+
+            <div class="section-heading">
+                <h1>Featured Projects</h1>
+            </div>
+
+            <div class="featured-grid">
+
+                <a href="project_details.html?project=reservation-app"
+                   class="project-card">
+                    <img src="assets/images/ReservationApp.png"
+                         alt="Reservation App">
+
+                    <div class="project-info">
+                        <h2>Reservation App</h2>
+                        <p>
+                            A studio reservation application featuring
+                            user accounts, room availability, and
+                            reservation management.
+                        </p>
+                    </div>
+                </a>
+
+
+                <a href="project_details.html?project=inventory-system"
+                   class="project-card">
+                    <img src="assets/images/Inventory.png"
+                         alt="Inventory System">
+
+                    <div class="project-info">
+                        <h2>Item and Inventory System</h2>
+                        <p>
+                            An interactive inventory system developed
+                            for Re:Silica, a student game project.
+                        </p>
+                    </div>
+                </a>
+
+
+                <a href="project_details.html?project=projectile-system"
+                   class="project-card">
+                    <img src="assets/images/Projectile.png"
+                         alt="Projectile System">
+
+                    <div class="project-info">
+                        <h2>Projectile System</h2>
+                        <p>
+                            A highly optimized projectile system
+                            designed to handle thousands of unique
+                            projectiles simultaneously.
+                        </p>
+                    </div>
+                </a>
+
+
+                <a href="project_details.html?project=movement-system"
+                   class="project-card">
+                    <img src="assets/images/MovementSystemInspector.png"
+                         alt="Movement System">
+
+                    <div class="project-info">
+                        <h2>Movement and Camera System</h2>
+                        <p>
+                            A modular first and third-person movement
+                            and camera system built around a state machine.
+                        </p>
+                    </div>
+                </a>
+
+            </div>
+
+            <div class="featured-footer">
+                <a href="projects.html" class="home-button">
+                    Explore All Projects
+                </a>
+            </div>
+
+        </main>
+
+    </div>
+
+    <div class="footer" id="footer"></div>
+
+    <script src="functions.js"></script>
 </body>
 </html>
