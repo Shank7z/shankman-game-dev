@@ -45,8 +45,8 @@ function setUpNavBar()
         '<div class="nav-center">' +
             '<a href="' + ROOT + 'projects.html"><div class="' + projectsClass + '"><h1>Projects</h1></div></a>' +
 		    '<a href="' + ROOT + 'about.html"><div class="' + aboutClass + '"><h1>About</h1></div></a>' +
-            //'<a href="' + ROOT + 'extras.html"><div class="' + extrasClass + '"><h1>Extras</h1></div></a>' +
-            //'<a href="' + ROOT + 'contact.html"><div class="' + contactClass + '"><h1>Contact</h1></div></a>' +
+            '<a href="' + ROOT + 'extras.html"><div class="' + extrasClass + '"><h1>Extras</h1></div></a>' +
+            '<a href="' + ROOT + 'contact.html"><div class="' + contactClass + '"><h1>Contact</h1></div></a>' +
         '</div>' +
 
         '<div class="nav-right">' +
